@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon
   id="skin.xonfluence"
-  version="6.0.6"
+  version="6.0.9"
   name="Xonfluence"
-  provider-name="Helly, bsoriano, jdig4240, rafikW">
+  provider-name="Helly, bsoriano, jdig4240, rafikW, Majsoft">
   <requires>
     <import addon="xbmc.gui" version="5.18.0"/>
     <import addon="script.favourites" version="8.1.2"/>

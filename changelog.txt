@@ -1,3 +1,17 @@
+6.0.9
+- Added Top 250 position after Ratings and Votes in Video OSD
+- Added German strings.po translations (thanks @dobbelina)
+- Increased DialogBox size and reduced font size from 13 to 12
+
+6.0.8
+- Cleaned up unused skin settings and label IDs
+- Updated numeric labels to use proper localization syntax
+- Synchronized strings.po files
+
+6.0.7
+- Added options to backup/restore skin's settings in new category Skin Maintenance
+- Added option to show Ratings and Votes on Video OSD
+
 6.0.6
 - Removed the obsolete service.library.data.provider dependency and migrated its skin functionality to script.skin.info.service
 
