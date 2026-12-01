@@ -74,7 +74,7 @@ msgstr "Minute"
 
 msgctxt "#31016"
 msgid "Elapsed time"
-msgstr "Verstrichen zeit"
+msgstr "Verstrichene Zeit"
 
 msgctxt "#31017"
 msgid "Info button"
@@ -250,11 +250,11 @@ msgstr "Aktuelle Wiedergabeliste"
 
 msgctxt "#31060"
 msgid "Recent movies (includes watched)"
-msgstr ""
+msgstr "Neuste Filme (inkl. gesehene)"
 
 msgctxt "#31061"
 msgid "Current selected"
-msgstr "Aktuell ausgewählt"
+msgstr "Aktuell ausgewählte"
 
 msgctxt "#31062"
 msgid "Episode backdrop"
@@ -266,11 +266,11 @@ msgstr "Zeige Lautstärke-Buttons"
 
 msgctxt "#31064"
 msgid "Volume buttons small jump"
-msgstr "Lautstärke-Button kleiner Sprung"
+msgstr "Lautstärke-Buttons kleiner Sprung"
 
 msgctxt "#31065"
 msgid "Favourites button action"
-msgstr "Funktion des Favoriten-Button"
+msgstr "Funktion des Favoriten-Buttons"
 
 msgctxt "#31066"
 msgid "Enable original confluence popup seek bar"
@@ -402,7 +402,7 @@ msgstr "Oberes linkes Widget immer einblenden"
 
 msgctxt "#31099"
 msgid "Use extra fanart on navigation"
-msgstr "Benutze extra Fanart bei Navigieren"
+msgstr "Benutze extra Fanart bei Navigation"
 
 msgctxt "#31100"
 msgid "Weather fanart"
@@ -458,7 +458,7 @@ msgstr "Benachrichtigung:"
 
 msgctxt "#31126"
 msgid "Recent episodes (includes watched)"
-msgstr ""
+msgstr "Letzte Episoden (inkl. gesehene)"
 
 msgctxt "#31127"
 msgid "TvTunes"
@@ -518,7 +518,7 @@ msgstr ""
 
 msgctxt "#31146"
 msgid "Enable busy animation"
-msgstr "Aktiviere Animation für Beschäftigt"
+msgstr "Aktiviere Animation für beschäftigt"
 
 msgctxt "#31147"
 msgid "Setup UPnP library"
@@ -538,7 +538,7 @@ msgstr "UPnP-Server auswählen"
 
 msgctxt "#31151"
 msgid "Restart kodi instead of system reboot"
-msgstr "Nur Kodi neu starten nicht das System"
+msgstr "Nur Kodi neu starten, nicht das System"
 
 msgctxt "#31152"
 msgid "Enable kiosk mode"
@@ -586,7 +586,7 @@ msgstr " Paket für "
 
 msgctxt "#31163"
 msgid "Update all backgrounds"
-msgstr "Aktualisieren aller Hintergrund"
+msgstr "Aktualisierung aller Hintergründe"
 
 msgctxt "#31164"
 msgid "Flags"
@@ -598,23 +598,23 @@ msgstr "Nie mehr fragen"
 
 msgctxt "#31166"
 msgid "Setup default background"
-msgstr "Standard Hintergrund konfigurieren"
+msgstr "Standard-Hintergrund konfigurieren"
 
 msgctxt "#31167"
 msgid "No backgrounds set, install and setup default backgrounds add-on?"
-msgstr "Kiene Hintergrunde konfiguriert, Standard Hintergrunde Addon installieren und konfigurieren?"
+msgstr "Keine Hintergründe konfiguriert, Standard-Hintergrund Addon installieren und konfigurieren?"
 
 msgctxt "#31168"
 msgid "Recent concerts (includes watched)"
-msgstr ""
+msgstr "Letzte Konzerte (inkl. gesehene)"
 
 msgctxt "#31169"
 msgid "Show main menu in all caps"
-msgstr ""
+msgstr "Zeige Hauptmenü in Großbuchstaben"
 
 msgctxt "#31170"
 msgid "Enable favourites script"
-msgstr ""
+msgstr "Akiviere Favoriten Script"
 
 msgctxt "#31171"
 msgid "Enable video Mike's script"
@@ -622,43 +622,43 @@ msgstr ""
 
 msgctxt "#31172"
 msgid "Disable video hardware acceleration for .AVI and .WMV"
-msgstr ""
+msgstr "Deaktiviere Videohardwarebeschleunigung für .avi und .wmv"
 
 msgctxt "#31173"
 msgid "Configure script.skin.info.service"
-msgstr ""
+msgstr "Konfiguriere script.skin.info.service"
 
 msgctxt "#31174"
 msgid "Show larger seekbar when rewinding or forwarding"
-msgstr ""
+msgstr "Zeige größere Suchleiste bei Zurück- und Vorwärtsspulen"
 
 msgctxt "#31175"
 msgid "Show seekbar with intro"
-msgstr ""
+msgstr "Zeige Suchleiste mit Intro"
 
 msgctxt "#31176"
 msgid "Hide shadow behind seekbar"
-msgstr ""
+msgstr "Deaktiviere Schatten hinter Suchleiste"
 
 msgctxt "#31177"
 msgid "Enable CPU temperature display"
-msgstr ""
+msgstr "Aktiviere CPU-Temperaturanzeige"
 
 msgctxt "#31178"
 msgid "Show chapter/cutlist markers on seekbar"
-msgstr ""
+msgstr "Zeige Kapitel/Schnittmarken auf Suchleiste"
 
 msgctxt "#31179"
 msgid "Show end time in OSD"
-msgstr ""
+msgstr "Zeige Endzeit im OSD"
 
 msgctxt "#31180"
 msgid "Premiered"
-msgstr ""
+msgstr "Premiere"
 
 msgctxt "#31181"
 msgid "Hide rating"
-msgstr ""
+msgstr "Deaktiviere Bewertung"
 
 msgctxt "#31182"
 msgid "Hide widgets until focused"
@@ -670,19 +670,19 @@ msgstr ""
 
 msgctxt "#31184"
 msgid "User selection thirteen"
-msgstr ""
+msgstr "Benutzerauswahl 13"
 
 msgctxt "#31185"
 msgid "User selection fourteen"
-msgstr ""
+msgstr ""Benutzerauswahl 14
 
 msgctxt "#31186"
 msgid "User selection fifteen"
-msgstr ""
+msgstr ""Benutzerauswahl 15
 
 msgctxt "#31187"
 msgid "Same director"
-msgstr ""
+msgstr "Gleicher Regisseur"
 
 msgctxt "#31188"
 msgid "Random concerts"
@@ -914,7 +914,7 @@ msgstr "Kommende Episoden"
 
 msgctxt "#31246"
 msgid "Since this is Xonfluence's first use, Kodi needs to be restarted for proper menu configuration.[CR][CR]Press the button below to proceed."
-msgstr ""
+msgstr "Da Xonfluence zum ersten Mal verwendet wird, muß Kodi neu gestartet werden.[CR][CR]Drücke den Button unten um fortzufahren."
 
 msgctxt "#31247"
 msgid "Move menu item"
@@ -930,7 +930,7 @@ msgstr "Hintergrund-Transparenz"
 
 msgctxt "#31250"
 msgid "Proceed with Kodi Exit"
-msgstr ""
+msgstr "Mit der Beendigung von kodi fortfahren"
 
 msgctxt "#31251"
 msgid "Suggested"
@@ -974,11 +974,11 @@ msgstr "Nächster Titel"
 
 msgctxt "#31262"
 msgid "Small"
-msgstr ""
+msgstr "Klein"
 
 msgctxt "#31263"
 msgid "Large"
-msgstr ""
+msgstr "Groß"
 
 msgctxt "#31267"
 msgid "Playing"
@@ -1050,7 +1050,7 @@ msgstr "Aktiviere Hintergrundvideo in PVR-Fenstern"
 
 msgctxt "#31285"
 msgid "Select Widget Layout"
-msgstr ""
+msgstr "Wähle Widget Layout"
 
 msgctxt "#31286"
 msgid "Remote"
@@ -1142,19 +1142,19 @@ msgstr "Speicherverbrauch:"
 
 msgctxt "#31311"
 msgid "Duration of OSD intro"
-msgstr ""
+msgstr "Dauer des OSD-Intro"
 
 msgctxt "#31312"
 msgid "Reboot to Android"
-msgstr ""
+msgstr "Neustart zu Android"
 
 msgctxt "#31313"
 msgid "Slower automatic scrolling"
-msgstr ""
+msgstr "Langsames automatisches Scrollen"
 
 msgctxt "#31314"
 msgid "Enable Extra Fanart if available"
-msgstr ""
+msgstr "Aktiviere zusätzliche Fanart wenn verfügbar"
 
 msgctxt "#31315"
 msgid "Submenu item"
@@ -1258,7 +1258,7 @@ msgstr "Artwork Herunterladen"
 
 msgctxt "#31344"
 msgid "Show widget fanart/extra fanart"
-msgstr ""
+msgstr "Zeige Widget Fanart/Extra Fanart"
 
 msgctxt "#31345"
 msgid "Show user video OSD button"
@@ -1270,7 +1270,7 @@ msgstr "Eine Ebene nach oben"
 
 msgctxt "#31347"
 msgid "Adjust Extra fanart cycle rate"
-msgstr ""
+msgstr "Wechselintervall für Extra Fanart anpassen"
 
 msgctxt "#31348"
 msgid "Emulationstation"
@@ -1314,7 +1314,7 @@ msgstr ""
 
 msgctxt "#31358"
 msgid "Hide Reboot to Android option in shutdown menu"
-msgstr ""
+msgstr "Deaktiere Neustart zu Android Option im Shutdown Menü"
 
 msgctxt "#31359"
 msgid "User video OSD button"
@@ -1350,7 +1350,7 @@ msgstr "Aktuelles Thema"
 
 msgctxt "#31368"
 msgid "Configure Extended Info"
-msgstr ""
+msgstr "Konfiguriere Erweiterte Info"
 
 msgctxt "#31369"
 msgid "Select main OSD colour"
@@ -1358,7 +1358,7 @@ msgstr "Wähle Hauptfarbe für OSD"
 
 msgctxt "#31370"
 msgid "Instant"
-msgstr ""
+msgstr "Sofort"
 
 msgctxt "#31371"
 msgid "Delayed"
@@ -1390,11 +1390,11 @@ msgstr "Zeige info zum Video im OSD-Menü"
 
 msgctxt "#31378"
 msgid "Open Extended Info for video info dialogs"
-msgstr ""
+msgstr "Öffne erweiterte Info für Videoinformationsdialoge"
 
 msgctxt "#31379"
 msgid "Weather (extended)"
-msgstr ""
+msgstr "Wetter (erweitert)"
 
 msgctxt "#31380"
 msgid "Enable playlist widget script"
@@ -1434,7 +1434,7 @@ msgstr "Medienansicht-Einstellungen"
 
 msgctxt "#31389"
 msgid "Use script.skinshortcuts for menu/submenu/widget configuration"
-msgstr ""
+msgstr "Benutze script.skinshortcuts für Menü/Untermenü/Widget Konfiguration"
 
 msgctxt "#31390"
 msgid "Skin default"
@@ -1458,7 +1458,7 @@ msgstr ""
 
 msgctxt "#31395"
 msgid "Customize Power menu"
-msgstr ""
+msgstr "Konfiguriere Powermenü"
 
 msgctxt "#31396"
 msgid "Enable choosing default menu item"
@@ -1474,7 +1474,7 @@ msgstr "Konfiguriere script.tv.show.next.aired"
 
 msgctxt "#31399"
 msgid "Enable Extended Info script"
-msgstr ""
+msgstr "Aktiviere Erweitertes Infoskript"
 
 msgctxt "#31400"
 msgid "OpenELEC OS"
@@ -1738,11 +1738,11 @@ msgstr "Kanal-Einstellungen"
 
 msgctxt "#31512"
 msgid "Customize addon shortcuts"
-msgstr ""
+msgstr "Addon Shortcuts anpassen"
 
 msgctxt "#31513"
 msgid "Disable item"
-msgstr ""
+msgstr "Deaktivere Punkt"
 
 msgctxt "#31514"
 msgid "Power Menu"
@@ -1754,7 +1754,7 @@ msgstr ""
 
 msgctxt "#31516"
 msgid "Submenu"
-msgstr ""
+msgstr "Untermenü"
 
 msgctxt "#31517"
 msgid "Home menu setup"
@@ -1762,15 +1762,15 @@ msgstr ""
 
 msgctxt "#31518"
 msgid "Delete/Disable System Menu Item?"
-msgstr ""
+msgstr "Lösche/Deaktivere System Menüeintrag?"
 
 msgctxt "#31519"
 msgid "Are you sure you want to remove/disable the System menu item?[CR]Please ensure that you have an alternative method of accessing Settings before you remove/disable this menu item."
-msgstr ""
+msgstr "Sicher den Systemmenüeintrag entfernen/deaktivieren?[CR]Bitte sicherstellen daß es eine alternative Methode gibt die Einstellungen zu erreichen, bevor es deaktiviert wird. "
 
 msgctxt "#31520"
 msgid "Manage Widgets"
-msgstr ""
+msgstr "Widgets verwalten"
 
 msgctxt "#31521"
 msgid "Widgets"
@@ -1778,59 +1778,59 @@ msgstr ""
 
 msgctxt "#31523"
 msgid "Widget Sort by"
-msgstr ""
+msgstr "Widget sortieren durch"
 
 msgctxt "#31524"
 msgid "Widget Sort order"
-msgstr ""
+msgstr "Widget Sortierreihenfolge"
 
 msgctxt "#31525"
 msgid "Widget item limit"
-msgstr ""
+msgstr "Widget Limit"
 
 msgctxt "#31526"
 msgid "TV Show status"
-msgstr ""
+msgstr "TV Serien Status"
 
 msgctxt "#31527"
 msgid "Number of episodes"
-msgstr ""
+msgstr "Anzahl der Episoden"
 
 msgctxt "#31528"
 msgid "Number of watched episodes"
-msgstr ""
+msgstr "Anzahl der gesehenen Episoden"
 
 msgctxt "#31529"
 msgid "Default widgets"
-msgstr ""
+msgstr "Standard Widget"
 
 msgctxt "#31532"
 msgid "Recently Added Movies"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Filme"
 
 msgctxt "#31533"
 msgid "Recently Played Movies"
-msgstr ""
+msgstr "Kürzlich gesehene Filme"
 
 msgctxt "#31534"
 msgid "Random Movies"
-msgstr ""
+msgstr "Zufällige Filme"
 
 msgctxt "#31535"
 msgid "In Progress Movies"
-msgstr ""
+msgstr "Gestartete Filme"
 
 msgctxt "#31536"
 msgid "Unwatched Movies"
-msgstr ""
+msgstr "Ungesehene Filme"
 
 msgctxt "#31537"
 msgid "Top Rated Movies"
-msgstr ""
+msgstr "Am besten bewertete Filme"
 
 msgctxt "#31538"
 msgid "Movie Genres"
-msgstr ""
+msgstr "Filmgenres"
 
 msgctxt "#31539"
 msgid "Movie Sets"
@@ -1841,152 +1841,152 @@ msgid "Movie Nodes"
 msgstr ""
 
 msgctxt "#31541"
-msgid "IMDB Top 250 Movies"
-msgstr ""
+msgid "IMDb Top 250 Movies"
+msgstr "IMDb Top 250 Filme"
 
 msgctxt "#31542"
 msgid "Decades"
-msgstr ""
+msgstr "Jahrzente"
 
 msgctxt "#31543"
 msgid "TV Shows"
-msgstr ""
+msgstr "Serien"
 
 msgctxt "#31544"
 msgid "Recently Added TV Shows"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Serien"
 
 msgctxt "#31545"
 msgid "Recently Played TV Shows"
-msgstr ""
+msgstr "Kürzlich abgespielte Serien "
 
 msgctxt "#31546"
 msgid "Random TV Shows"
-msgstr ""
+msgstr "Zufällige Serie"
 
 msgctxt "#31547"
 msgid "In Progress TV Shows"
-msgstr ""
+msgstr "Gestartete Serien"
 
 msgctxt "#31548"
 msgid "Unwatched TV Shows"
-msgstr ""
+msgstr "Ungesehene Serien"
 
 msgctxt "#31549"
 msgid "Top Rated TV Shows"
-msgstr ""
+msgstr "Topp bewertete Serien"
 
 msgctxt "#31550"
 msgid "TV Show Genres"
-msgstr ""
+msgstr "Serien Genres"
 
 msgctxt "#31551"
 msgid "TV Show Nodes"
-msgstr ""
+msgstr "Serien Nodes"
 
 msgctxt "#31552"
 msgid "Recently Added Episodes"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Episoden"
 
 msgctxt "#31553"
 msgid "Recently Played Episodes"
-msgstr ""
+msgstr "Kürzlich abgespielte Episoden"
 
 msgctxt "#31554"
 msgid "Random Episodes"
-msgstr ""
+msgstr "Zufällige Episoden"
 
 msgctxt "#31555"
 msgid "In Progress Episodes"
-msgstr ""
+msgstr "Gestartete Episoden"
 
 msgctxt "#31556"
 msgid "Unwatched Episodes"
-msgstr ""
+msgstr "Ungesehene Episoden"
 
 msgctxt "#31557"
 msgid "Top Rated Episodes"
-msgstr ""
+msgstr "Topp bewertete Episoden"
 
 msgctxt "#31559"
 msgid "Recommended Episodes"
-msgstr ""
+msgstr "Empfohlene Episoden"
 
 msgctxt "#31560"
 msgid "Recently Added Episodes (with watched)"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Episoden (inkl. gesehene)"
 
 msgctxt "#31561"
 msgid "Recently Added Albums"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Alben"
 
 msgctxt "#31562"
 msgid "Recently Played Albums"
-msgstr ""
+msgstr "Kürzlich gespielte Alben"
 
 msgctxt "#31563"
 msgid "Recently Released Albums"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Alben"
 
 msgctxt "#31564"
 msgid "Top 100 Albums"
-msgstr ""
+msgstr "Top 100 Alben"
 
 msgctxt "#31565"
 msgid "Random Albums"
-msgstr ""
+msgstr "Zufällige alben"
 
 msgctxt "#31566"
 msgid "Most played albums"
-msgstr ""
+msgstr "Am häufigsten gespielte Alben"
 
 msgctxt "#31567"
 msgid "Recently Added Artists"
-msgstr ""
+msgstr "Kürzlich hinzugefügter Künstler"
 
 msgctxt "#31568"
 msgid "Random Artists"
-msgstr ""
+msgstr "Zufälliger Künstler"
 
 msgctxt "#31569"
 msgid "Music Nodes"
-msgstr ""
+msgstr "Musik Nodes"
 
 msgctxt "#31570"
 msgid "Recently Added Songs"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Songs"
 
 msgctxt "#31571"
 msgid "Recently Released Songs"
-msgstr ""
+msgstr "Kürzlich veröffentlichte Songs"
 
 msgctxt "#31572"
 msgid "Most Played Songs"
-msgstr ""
+msgstr "Am häufigsten gespielte Sogs"
 
 msgctxt "#31573"
 msgid "Random Songs"
-msgstr ""
+msgstr "Zufällige Songs"
 
 msgctxt "#31574"
 msgid "Recently Added Music Videos"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Musikvideos"
 
 msgctxt "#31575"
 msgid "Recently Added Music Videos (with watched)"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Musikvideos (inkl. gesehene)"
 
 msgctxt "#31576"
 msgid "In-Progress Music Videos"
-msgstr ""
+msgstr "Laufende Musikvideos"
 
 msgctxt "#31577"
 msgid "Random Music Videos"
-msgstr ""
+msgstr "Zufällige Musikvideos"
 
 msgctxt "#31578"
 msgid "Unwatched Music Videos"
-msgstr ""
+msgstr "Ungesehene Musikvideos"
 
 msgctxt "#31579"
 msgid "PVR"
@@ -1994,59 +1994,59 @@ msgstr ""
 
 msgctxt "#31580"
 msgid "Last Played TV Channels"
-msgstr ""
+msgstr "Zuletzt angezeigter TV-Kanal"
 
 msgctxt "#31581"
 msgid "Active TV Recordings"
-msgstr ""
+msgstr "Laufende TV-Aufnahmen"
 
 msgctxt "#31582"
 msgid "Grouped Active TV Recordings"
-msgstr ""
+msgstr "Gruppierte laufende TV-Aufnahmen"
 
 msgctxt "#31583"
 msgid "Grouped Deleted TV Recordings"
-msgstr ""
+msgstr "Gruppierte gelöschte TV-Aufnahmen"
 
 msgctxt "#31584"
 msgid "Last Played Radio Channels"
-msgstr ""
+msgstr "Zuletzt gespielte Radiosender"
 
 msgctxt "#31585"
 msgid "Active Radio Recordings"
-msgstr ""
+msgstr "Laufende Radioaufnahme"
 
 msgctxt "#31586"
 msgid "Grouped Active Radio Recordings"
-msgstr ""
+msgstr "Gruppierte laufenden Radioaufnahmen"
 
 msgctxt "#31587"
 msgid "Grouped Deleted Radio Recordings"
-msgstr ""
+msgstr "Gruppierte gelöschte Radioaufnahmen"
 
 msgctxt "#31588"
 msgid "Daily Weather Forecast"
-msgstr ""
+msgstr "Tägliche Wettervorhersage"
 
 msgctxt "#31589"
 msgid "Hourly Weather Forecast"
-msgstr ""
+msgstr "Stündliche Wettervorhersage"
 
 msgctxt "#31590"
 msgid "Recently added movies (with watched)"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Filme (inkl. gesehene)"
 
 msgctxt "#31597"
 msgid "Recently Added TV Shows (with watched)"
-msgstr ""
+msgstr "Kürzlich hinzugefügte Serien (inkl. gesehene)"
 
 msgctxt "#31598"
 msgid "Recently Played TV Shows (with fully played)"
-msgstr ""
+msgstr "Kürzlich gespielte Serien (mit komplett gesehenen)"
 
 msgctxt "#31633"
 msgid "Video stream cache"
-msgstr ""
+msgstr "Videostream Cache"
 
 msgctxt "#31648"
 msgid "Low List"
@@ -2106,7 +2106,7 @@ msgstr "Frankreich"
 
 msgctxt "#31712"
 msgid "Skin Settings"
-msgstr ""
+msgstr "Skineinstellungen"
 
 msgctxt "#31891"
 msgid "Backup"
@@ -2114,15 +2114,15 @@ msgstr ""
 
 msgctxt "#31893"
 msgid "Load skin's settings from a file"
-msgstr ""
+msgstr "Lade Skineinstellungen aus einer Datei"
 
 msgctxt "#31894"
 msgid "Save skin's settings to a file"
-msgstr ""
+msgstr "Speichere Skineinstellungen in eine Datei"
 
 msgctxt "#31895"
-msgid "Show ratings and votes in OSD"
-msgstr ""
+msgid "Show ratings and votes and Top250 position in OSD"
+msgstr "Zeige Bewertungen und Stimmen und Top250 Position im OSD"
 
 msgctxt "#31901"
 msgid "36-hour forecast"

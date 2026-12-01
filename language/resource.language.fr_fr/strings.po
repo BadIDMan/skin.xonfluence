@@ -2162,7 +2162,7 @@ msgid "Save skin's settings to a file"
 msgstr ""
 
 msgctxt "#31895"
-msgid "Show ratings and votes in OSD"
+msgid "Show ratings and votes and Top250 position in OSD"
 msgstr ""
 
 msgctxt "#31901"
