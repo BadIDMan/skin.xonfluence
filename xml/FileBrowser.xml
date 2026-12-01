@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <window>
     <defaultcontrol always="true">450</defaultcontrol>
     <coordinates>
@@ -84,17 +84,18 @@
                     <control type="image">
                         <left>3</left>
                         <top>4</top>
-                        <width>120</width>
+                        <width>60</width>
                         <height>60</height>
                         <texture>$INFO[Listitem.Icon]</texture>
+                        <aspectratio align="center">keep</aspectratio>
                         <colordiffuse>33FFFFFF</colordiffuse>
                         <bordertexture border="3">black-back2.png</bordertexture>
                         <bordersize>2</bordersize>
                     </control>
                     <control type="label">
-                        <left>135</left>
+                        <left>75</left>
                         <top>33</top>
-                        <width>675</width>
+                        <width>735</width>
                         <height>0</height>
                         <font>font13</font>
                         <textcolor>grey</textcolor>
@@ -126,16 +127,17 @@
                     <control type="image">
                         <left>3</left>
                         <top>4</top>
-                        <width>120</width>
+                        <width>60</width>
                         <height>60</height>
                         <texture>$INFO[Listitem.Icon]</texture>
+                        <aspectratio align="center">keep</aspectratio>
                         <bordertexture border="3">black-back2.png</bordertexture>
                         <bordersize>2</bordersize>
                     </control>
                     <control type="label">
-                        <left>135</left>
+                        <left>75</left>
                         <top>33</top>
-                        <width>675</width>
+                        <width>735</width>
                         <height>0</height>
                         <font>font13</font>
                         <textcolor>white</textcolor>
@@ -157,29 +159,30 @@
                 <onright>61</onright>
                 <pagecontrol>61</pagecontrol>
                 <scrolltime>200</scrolltime>
-                <itemlayout height="138" width="825">
+                <itemlayout height="69" width="825">
                     <control type="image">
                         <left>0</left>
                         <top>0</top>
                         <width>825</width>
-                        <height>129</height>
+                        <height>64</height>
                         <texture border="5">button-nofocus.png</texture>
                     </control>
                     <control type="image">
                         <left>3</left>
                         <top>4</top>
-                        <width>120</width>
+                        <width>60</width>
                         <height>60</height>
                         <texture>$INFO[Listitem.Icon]</texture>
+                        <aspectratio align="center">keep</aspectratio>
                         <colordiffuse>33FFFFFF</colordiffuse>
                         <bordertexture border="3">black-back2.png</bordertexture>
                         <bordersize>2</bordersize>
                     </control>
                     <control type="label">
-                        <left>135</left>
+                        <left>75</left>
                         <top>33</top>
-                        <width>675</width>
-                        <height>60</height>
+                        <width>735</width>
+                        <height>0</height>
                         <font>font13</font>
                         <textcolor>grey</textcolor>
                         <selectedcolor>selected</selectedcolor>
@@ -210,16 +213,17 @@
                     <control type="image">
                         <left>3</left>
                         <top>4</top>
-                        <width>120</width>
+                        <width>60</width>
                         <height>60</height>
                         <texture>$INFO[Listitem.Icon]</texture>
+                        <aspectratio align="center">keep</aspectratio>
                         <bordertexture border="3">black-back2.png</bordertexture>
                         <bordersize>2</bordersize>
                     </control>
                     <control type="label">
-                        <left>135</left>
+                        <left>75</left>
                         <top>33</top>
-                        <width>675</width>
+                        <width>735</width>
                         <height>0</height>
                         <font>font13</font>
                         <textcolor>white</textcolor>

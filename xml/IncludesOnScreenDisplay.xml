@@ -716,24 +716,48 @@
                     <label>$INFO[Player.Time(hh:mm:ss)]</label>
                 </control>
 
-
-
-                <!-- Left label: ratings and votes -->
-                <control type="label" id="1">
-                    <visible>!VideoPlayer.Content(LiveTV)</visible>
+                <!-- Ratings, votes and Top250 position -->
+                <control type="grouplist" id="1">
                     <left>0</left>
                     <top>39</top>
-                    <width>350</width>
+                    <width>800</width>
                     <height>60</height>
-                    <font>font12</font>
-                    <textcolor>grey</textcolor>
-                    <align>left</align>
-                    <aligny>center</aligny>
-                    <visible>!VideoPlayer.Content(LiveTV)</visible>
-                    <label>$INFO[VideoPlayer.RatingAndVotes]</label>
-                    <visible>Skin.HasSetting(ShowRatingsOSD)</visible>
+                    <orientation>horizontal</orientation>
+                    <itemgap>0</itemgap>
+                    <visible>!VideoPlayer.Content(LiveTV) + Skin.HasSetting(ShowRatingsOSD)</visible>
+                    <!-- Ratings and votes -->
+                    <control type="label" id="2">
+                        <width min="1" max="450">auto</width>
+                        <height>60</height>
+                        <font>font12</font>
+                        <textcolor>grey</textcolor>
+                        <align>left</align>
+                        <aligny>center</aligny>
+                        <label>$INFO[VideoPlayer.RatingAndVotes]</label>
+                    </control>
+                    <!-- Top250 label in white -->
+                    <control type="label" id="3">
+                        <width min="1" max="250">auto</width>
+                        <height>60</height>
+                        <font>font12</font>
+                        <textcolor>white</textcolor>
+                        <align>left</align>
+                        <aligny>center</aligny>
+                        <label>  $LOCALIZE[13409]: </label>
+                        <visible>!String.IsEmpty(VideoPlayer.Top250)</visible>
+                    </control>
+                    <!-- Top250 position in red -->
+                    <control type="label" id="4">
+                        <width min="1" max="100">auto</width>
+                        <height>60</height>
+                        <font>font12</font>
+                        <textcolor>red</textcolor>
+                        <align>left</align>
+                        <aligny>center</aligny>
+                        <label>$INFO[VideoPlayer.Top250]</label>
+                        <visible>!String.IsEmpty(VideoPlayer.Top250)</visible>
+                    </control>
                 </control>
-
 
                 <control type="label" id="1">
                     <visible>VideoPlayer.Content(LiveTV)</visible>
